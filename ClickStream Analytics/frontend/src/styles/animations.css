@@ -1,0 +1,144 @@
+/* THE CLICKSTREAM UNIVERSE — Motion System */
+@keyframes csFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes csScaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.96) translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes csShimmer {
+  0% {
+    background-position: -450px 0;
+  }
+  100% {
+    background-position: 450px 0;
+  }
+}
+
+@keyframes csToastIn {
+  from {
+    opacity: 0;
+    transform: translateX(20px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@keyframes csAuroraDrift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(28px, -22px, 0) scale(1.07);
+  }
+}
+
+@keyframes csOrbitSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes csPulseGlow {
+  0%, 100% {
+    opacity: 0.55;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+}
+
+@keyframes csFlowDash {
+  to {
+    stroke-dashoffset: -48;
+  }
+}
+
+.cs-page-enter {
+  animation: csFadeUp 340ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.cs-dropdown-enter {
+  animation: csScaleIn 160ms cubic-bezier(0.16, 1, 0.3, 1) both;
+  transform-origin: top right;
+}
+
+.cs-modal-enter {
+  animation: csScaleIn 200ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.cs-toast-enter {
+  animation: csToastIn 220ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.cs-aurora-blob {
+  animation: csAuroraDrift 24s ease-in-out infinite;
+}
+
+.cs-orbit-slow {
+  transform-origin: center;
+  animation: csOrbitSpin 48s linear infinite;
+}
+
+.cs-orbit-reverse {
+  transform-origin: center;
+  animation: csOrbitSpin 36s linear infinite reverse;
+}
+
+.cs-flow-line {
+  stroke-dasharray: 6 6;
+  animation: csFlowDash 2.2s linear infinite;
+}
+
+.cs-node-pulse {
+  animation: csPulseGlow 3.2s ease-in-out infinite;
+}
+
+.cs-skeleton {
+  background: linear-gradient(
+    90deg,
+    rgba(148, 163, 184, 0.1) 25%,
+    rgba(148, 163, 184, 0.22) 50%,
+    rgba(148, 163, 184, 0.1) 75%
+  );
+  background-size: 900px 100%;
+  animation: csShimmer 1.45s infinite linear;
+  border-radius: 0.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cs-page-enter,
+  .cs-dropdown-enter,
+  .cs-modal-enter,
+  .cs-toast-enter,
+  .cs-aurora-blob,
+  .cs-orbit-slow,
+  .cs-orbit-reverse,
+  .cs-flow-line,
+  .cs-node-pulse,
+  .cs-skeleton {
+    animation: none !important;
+  }
+}

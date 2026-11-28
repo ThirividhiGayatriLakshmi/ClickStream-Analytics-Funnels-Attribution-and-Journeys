@@ -1,0 +1,73 @@
+/* CLICKSTREAM — Obsidian & Crystal Intelligence Tokens */
+:root {
+  /* Crystal Intelligence — Light Theme (Porcelain & Brushed Silver) */
+  --bg-canvas: #F6F7FA;
+  --bg-secondary: #EEF1F6;
+  --bg-surface: #FFFFFF;
+  --bg-elevated: #F9FAFC;
+  --bg-autofill: #F9FAFC;
+  --bg-glass: rgba(255, 255, 255, 0.84);
+  --bg-sidebar: rgba(255, 255, 255, 0.90);
+  --bg-topbar: rgba(246, 247, 250, 0.82);
+  --bg-hover: rgba(15, 23, 42, 0.04);
+
+  --text-primary: #0F172A;
+  --text-secondary: #475569;
+  --text-muted: #94A3B8;
+  --text-silver: #334155;
+
+  --border-subtle: #E2E6EE;
+  --border-strong: #CBD3E1;
+  --border-glow: rgba(79, 70, 229, 0.22);
+
+  --accent-primary: #4F46E5;
+  --accent-secondary: #0891B2;
+  --accent-violet: #6D5DF0;
+  --accent-cyan: #0891B2;
+  --accent-emerald: #10B981;
+  --accent-amber: #D97706;
+  --accent-coral: #E11D48;
+
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.25rem;
+
+  --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.04), 0 8px 24px -10px rgba(15, 23, 42, 0.06);
+  --shadow-card-hover: 0 12px 28px -10px rgba(15, 23, 42, 0.10), 0 2px 6px rgba(15, 23, 42, 0.04);
+  --shadow-dropdown: 0 20px 44px -12px rgba(15, 23, 42, 0.14), 0 0 0 1px rgba(226, 230, 238, 0.95);
+}
+
+.dark {
+  /* Obsidian Intelligence — Dark Theme */
+  --bg-canvas: #050609;
+  --bg-secondary: #090C12;
+  --bg-surface: #10141D;
+  --bg-elevated: #0D1119;
+  --bg-autofill: #0C1018;
+  --bg-glass: rgba(16, 20, 29, 0.72);
+  --bg-sidebar: rgba(9, 12, 18, 0.88);
+  --bg-topbar: rgba(5, 6, 9, 0.78);
+  --bg-hover: rgba(217, 226, 242, 0.05);
+
+  --text-primary: #F4F6FA;
+  --text-secondary: #A2A9B8;
+  --text-muted: #737D91;
+  --text-silver: #D9E2F2;
+
+  --border-subtle: rgba(217, 226, 242, 0.09);
+  --border-strong: rgba(217, 226, 242, 0.18);
+  --border-glow: rgba(85, 201, 232, 0.28);
+
+  --accent-primary: #8174F2;
+  --accent-secondary: #55C9E8;
+  --accent-violet: #8174F2;
+  --accent-cyan: #55C9E8;
+  --accent-emerald: #36C99A;
+  --accent-amber: #EAB96C;
+  --accent-coral: #F47C88;
+
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.45), 0 14px 36px -12px rgba(0, 0, 0, 0.7);
+  --shadow-card-hover: 0 20px 44px -12px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(217, 226, 242, 0.16);
+  --shadow-dropdown: 0 26px 56px -14px rgba(0, 0, 0, 0.9), 0 0 0 1px rgba(217, 226, 242, 0.14);
+}
